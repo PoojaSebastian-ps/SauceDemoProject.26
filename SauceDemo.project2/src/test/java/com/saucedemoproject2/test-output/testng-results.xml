@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-27T11:54:26 IST" name="Suite" finished-at="2026-12-27T11:55:02 IST" duration-ms="35953">
+    <groups>
+    </groups>
+    <test started-at="2026-12-27T11:54:26 IST" name="Test2" finished-at="2026-12-27T11:54:49 IST" duration-ms="23748">
+      <class name="com.saucedemoproject2.CheckOutTest">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:com.saucedemoproject2.CheckOutTest@710f4dc7]" started-at="2026-12-27T11:54:26 IST" name="launchBrowser" finished-at="2026-12-27T11:54:28 IST" duration-ms="1880" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="enterData()[pri:0, instance:com.saucedemoproject2.CheckOutTest@710f4dc7]" started-at="2026-12-27T11:54:28 IST" name="enterData" finished-at="2026-12-27T11:54:33 IST" duration-ms="5575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterData -->
+        <test-method signature="checkout()[pri:0, instance:com.saucedemoproject2.CheckOutTest@710f4dc7]" started-at="2026-12-27T11:54:33 IST" name="checkout" finished-at="2026-12-27T11:54:49 IST" duration-ms="15856" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkout -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.saucedemoproject2.CheckOutTest@710f4dc7]" started-at="2026-12-27T11:54:49 IST" name="closeDriver" finished-at="2026-12-27T11:54:49 IST" duration-ms="392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.saucedemoproject2.CheckOutTest -->
+    </test> <!-- Test2 -->
+    <test started-at="2026-12-27T11:54:26 IST" name="Test1" finished-at="2026-12-27T11:55:02 IST" duration-ms="35953">
+      <class name="com.saucedemoproject2.RemoveFromCartTest">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:com.saucedemoproject2.RemoveFromCartTest@4c12331b]" started-at="2026-12-27T11:54:26 IST" name="launchBrowser" finished-at="2026-12-27T11:54:28 IST" duration-ms="1850" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="enterData()[pri:0, instance:com.saucedemoproject2.RemoveFromCartTest@4c12331b]" started-at="2026-12-27T11:54:28 IST" name="enterData" finished-at="2026-12-27T11:54:33 IST" duration-ms="5199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterData -->
+        <test-method signature="removeItem()[pri:0, instance:com.saucedemoproject2.RemoveFromCartTest@4c12331b]" started-at="2026-12-27T11:54:33 IST" name="removeItem" finished-at="2026-12-27T11:55:01 IST" duration-ms="28503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeItem -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:com.saucedemoproject2.RemoveFromCartTest@4c12331b]" started-at="2026-12-27T11:55:01 IST" name="closeDriver" finished-at="2026-12-27T11:55:02 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- com.saucedemoproject2.RemoveFromCartTest -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
